@@ -1,0 +1,234 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>NYX Community | Tournament Archive</title>
+<style>
+:root{--bg:#080b12;--panel:#111a27;--panel2:#172333;--line:#2a394d;--txt:#eef4fb;--muted:#93a3b9;--teal:#58dfd0;--gold:#f0c36c;--green:#70d7a8;--red:#f17c86}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -15%,#1b3b42 0,transparent 36%),var(--bg);color:var(--txt);font:15px/1.55 system-ui,-apple-system,Segoe UI,sans-serif}button,input{font:inherit}button{cursor:pointer}
+.wrap{max-width:1240px;margin:auto;padding:0 22px}header{position:sticky;top:0;z-index:9;background:#080b12eF;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.head{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:18px}.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.1em}.mark{height:42px;width:42px;border-radius:12px;border:1px solid #43867f;background:linear-gradient(145deg,#16413f,#101a25);display:grid;place-items:center;color:var(--teal);font-size:20px}.brand small{display:block;font-size:9px;color:var(--muted);letter-spacing:.22em}.nav{display:flex;gap:5px;flex-wrap:wrap}.nav button,.back{border:1px solid transparent;border-radius:9px;padding:9px 13px;background:transparent;color:var(--muted)}.nav button.active,.nav button:hover,.back:hover{color:var(--txt);background:var(--panel2);border-color:var(--line)}
+.hero{padding:47px 0 28px}.eyebrow{color:var(--teal);font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:850}.hero h1{font-size:clamp(36px,6vw,62px);line-height:1.03;letter-spacing:-.055em;margin:10px 0}.hero p{color:var(--muted);max-width:700px;margin:0}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:0 0 28px}.metric,.panel,.card{border:1px solid var(--line);background:var(--panel);border-radius:14px}.metric{padding:15px}.metric b{display:block;font-size:25px}.metric span{font-size:10px;letter-spacing:.13em;color:var(--muted)}
+.section{margin:30px 0}.section-title{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:13px}.section-title h2{font-size:24px;margin:0;letter-spacing:-.03em}.section-title p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.card{padding:18px;text-align:left;color:var(--txt);width:100%;transition:.15s;background:linear-gradient(145deg,#152332,#101722)}.card:hover{border-color:#4a827d;transform:translateY(-2px)}.card h3{margin:6px 0;font-size:18px}.card p{margin:0;color:var(--muted);font-size:12px}.winner{color:var(--gold);font-weight:850;font-size:20px;margin-top:12px}.tag{display:inline-block;border:1px solid #355b57;background:#12312e;color:var(--teal);padding:2px 8px;border-radius:30px;font-size:10px}
+.toolbar{display:flex;gap:9px;margin-bottom:12px}.toolbar input{width:100%;background:#0b121d;color:var(--txt);border:1px solid var(--line);border-radius:9px;padding:11px 13px;outline:none}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:13px;background:var(--panel)}table{border-collapse:collapse;width:100%;font-size:13px}th{text-align:left;background:#0e1621;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.12em}th,td{padding:12px 14px;border-bottom:1px solid #233145;white-space:nowrap}tbody tr:last-child td{border-bottom:0}tbody tr.clickrow{cursor:pointer}tbody tr.clickrow:hover{background:#192638}.link{border:0;background:none;color:var(--teal);padding:0;text-align:left;font-weight:750}.gold{color:var(--gold)}.good{color:var(--green)}.muted{color:var(--muted)}
+.view{padding:30px 0 70px}.back{padding-left:0;margin-bottom:14px}.profile-hero{padding:24px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(125deg,#18343a,#111a27 65%);margin-bottom:16px}.profile-hero h1{font-size:clamp(30px,5vw,48px);margin:5px 0;letter-spacing:-.04em}.profile-hero p{margin:0;color:var(--muted)}.profile-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:15px 0 24px}.profile-stats .metric{background:#0e1723}.subhead{font-size:17px;margin:23px 0 10px}.empty{padding:26px;text-align:center;color:var(--muted)}.notice{font-size:12px;color:var(--muted);margin-top:10px;max-width:850px}.twocol{display:grid;grid-template-columns:1fr 1fr;gap:14px}.mini{padding:15px;border:1px solid var(--line);border-radius:12px;background:#101925}.mini h3{margin:0 0 9px;font-size:15px}.mini p{margin:4px 0;color:var(--muted);font-size:13px}footer{border-top:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:11px}
+@media(max-width:760px){.wrap{padding:0 14px}.head{align-items:flex-start;flex-direction:column;padding:12px 0}.nav{width:100%;overflow:auto;flex-wrap:nowrap}.nav button{white-space:nowrap}.metrics,.profile-stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:1fr}.twocol{grid-template-columns:1fr}.hero{padding-top:32px}}
+.connect-box{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:9px}.connect-box label{font-size:12px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.08em}.connect-box input{width:100%;box-sizing:border-box;background:#0d1320;color:var(--txt);border:1px solid var(--line);border-radius:9px;padding:12px;font:inherit}.connect-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.connect-btn{background:var(--teal);color:#07111a;border:0;border-radius:8px;padding:10px 14px;font-weight:800;cursor:pointer}.connect-btn.secondary{background:transparent;color:var(--txt);border:1px solid var(--line)}#sync-status{font-size:12px;color:var(--muted)}
+</style></head><body>
+<header><div class="wrap head"><div class="brand"><div class="mark">N</div><div>NYX COMMUNITY<small>COMPETITIVE ARCHIVE</small></div></div><nav class="nav"><button class="active" data-page="home">Overview</button><button data-page="tournaments">Tournaments</button><button data-page="players">Players</button><button data-page="teams">Teams</button></nav></div></header>
+<div class="wrap">
+<section id="home" class="hero"><div class="eyebrow">Official community records</div><h1>Every match.<br><span style="color:var(--teal)">Every legacy.</span></h1><p>Explore tournament editions, standings, team lineups, player careers and organization histories from the NYX Community archive.</p></section>
+<section class="section" id="sheet-connect"><div class="section-title"><div><h2>Live database connection</h2><p>Automatically syncs from the NYX Google Sheet on load. Use Sync now to refresh manually.</p></div></div><div class="connect-box"><label for="sheet-url">Google Apps Script web app URL</label><input id="sheet-url" type="url" placeholder="https://script.google.com/macros/s/.../exec"><div class="connect-actions"><button id="connect-sheet" class="connect-btn">Save & connect</button><button id="sync-sheet" class="connect-btn secondary">Sync now</button><span id="sync-status" role="status">Loading live database…</span></div></div></section>
+<div class="metrics" id="metrics"></div>
+<section class="section"><div class="section-title"><div><h2>Recorded tournaments</h2><p>Choose an edition to open its teams, placements and participating players.</p></div></div><div class="grid" id="home-events"></div></section>
+<section class="section"><div class="section-title"><div><h2>Career leaders</h2><p>Player career statistics from the source database.</p></div></div><div class="tablewrap"><table><thead><tr><th>Player</th><th>Games</th><th>W–L</th><th>Win rate</th><th>Titles</th></tr></thead><tbody id="leaders"></tbody></table></div></section>
+<section id="listing" class="view" hidden><button class="back" onclick="go('home')">← Overview</button><div class="section-title"><div><h2 id="list-title"></h2><p id="list-sub"></p></div></div><div class="toolbar"><input id="filter" placeholder="Search by name…"></div><div class="tablewrap"><table><thead id="list-head"></thead><tbody id="list-body"></tbody></table></div></section>
+<section id="detail" class="view" hidden></section>
+</div>
+<footer><div class="wrap">NYX COMMUNITY · Historical tournament archive · Source: NYX Community Tournament Database.</div></footer>
+<script>
+// Paste your deployed Google Apps Script /exec URL below so all visitors auto-sync on load:
+const DEFAULT_SHEET_ENDPOINT = "https://script.google.com/macros/s/YOUR_DEPLOYMENT_ID/exec";
+
+let DB={"sheets":{"Tournament Directory":[],"Team Directory":[],"Team Statistics":[],"Team Tournament History":[],"Roster History":[],"Match Results":[],"Game Records":[],"Player Directory":[],"Player Statistics":[],"Player Tournament History":[],"Prize Money":[],"Special Events":[]}};
+let S=DB.sheets;
+const $=id=>document.getElementById(id);
+const rows=n=>S[n]||[];
+const normId=v=>String(v??"").trim().toUpperCase();
+const fmt=v=>v===null||v===undefined||String(v).trim()===""?"—":String(v);
+function parseNum(v){if(typeof v==="number")return v;const s=String(v??"").replace("%","").trim();const n=Number(s);return Number.isFinite(n)?n:NaN;}
+function pct(v){const n=parseNum(v);if(Number.isNaN(n))return fmt(v);return n<=1?(n*100).toFixed(1)+"%":n.toFixed(1)+"%";}
+
+let events=rows("Tournament Directory"),stats=rows("Player Statistics"),players=rows("Player Directory"),teams=rows("Team Directory");
+function refreshDataRefs(){events=rows("Tournament Directory");stats=rows("Player Statistics");players=rows("Player Directory");teams=rows("Team Directory");}
+function eventById(id){return events.find(x=>normId(x.Event_ID)===normId(id))||{}}
+function playerStats(id){return stats.find(x=>normId(x.Player_ID)===normId(id))||{}}
+function playerById(id){return players.find(x=>normId(x.Player_ID)===normId(id))||{}}
+function placementRank(p){let s=String(p||"").toLowerCase();if(s.includes("champion")||s==="1st")return 1;if(s.includes("runner")||s==="2nd")return 2;if(s.includes("3rd"))return 3;let m=s.match(/(\d+)/);return m?Number(m[1]):99}
+
+function renderHome(){
+  $("metrics").innerHTML=[
+    ["TOURNAMENTS",events.length],
+    ["PLAYERS",stats.length],
+    ["ORGANIZATIONS",teams.length],
+    ["PLAYER GAMES",stats.reduce((a,x)=>a+(parseNum(x["Games Played"])||0),0)]
+  ].map(x=>`<div class="metric"><b>${x[1]}</b><span>${x[0]}</span></div>`).join("");
+  $("home-events").innerHTML=[...events].reverse().map(eventCard).join("");
+  let leaders=[...stats].sort((a,b)=>(parseNum(b["Win Rate"])||0)-(parseNum(a["Win Rate"])||0)).slice(0,8);
+  $("leaders").innerHTML=leaders.map(p=>`<tr><td><button class="link" onclick="openPlayer('${p.Player_ID}')">${fmt(p.Player)}</button></td><td>${fmt(p["Games Played"])}</td><td>${fmt(p.Wins)}–${fmt(p.Losses)}</td><td>${pct(p["Win Rate"])}</td><td class="gold">${fmt(p.Championships)}</td></tr>`).join("");
+}
+function eventCard(e){
+  return `<button class="card" onclick="openEvent('${e.Event_ID}')"><span class="eyebrow">${fmt(e["Date / Edition"])}</span><h3>${fmt(e.Type)}</h3><p>${fmt(e.Format)}</p><div class="winner">${fmt(e.Champion)}</div><p>Champion · ${fmt(e["Prize Pool"])}</p><p style="margin-top:12px;color:var(--teal)">View tournament →</p></button>`;
+}
+renderHome();
+
+function go(page){
+  $("home").hidden=page!=="home";
+  $("sheet-connect").hidden=page!=="home";
+  $("metrics").hidden=page!=="home";
+  document.querySelectorAll(".section").forEach(x=>x.hidden=page!=="home");
+  $("listing").hidden=true;$("detail").hidden=true;
+  document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===page));
+  if(page==="home")return;
+  renderList(page);
+}
+function renderList(page){
+  $("listing").hidden=false;
+  let config=page==="players"
+    ?{title:"Player directory",sub:"Select a player to open their career profile.",data:players,cols:["Player","Games","W–L","Win Rate","Team History","Roles"],id:"Player_ID"}
+    :{title:"Organization directory",sub:"Select an organization to inspect its recorded history.",data:teams,cols:["Official Team","Abbreviation","Historical Names / Aliases","Tournament Appearances","Best Achievement"],id:"Org_ID"};
+  $("list-title").textContent=config.title;$("list-sub").textContent=config.sub;
+  $("list-head").innerHTML="<tr>"+config.cols.map(x=>`<th>${x}</th>`).join("")+"</tr>";
+  function draw(){
+    let q=$("filter").value.toLowerCase();
+    let arr=config.data.filter(r=>Object.values(r).some(v=>String(v??"").toLowerCase().includes(q)));
+    $("list-body").innerHTML=arr.map(r=>`<tr class="clickrow" onclick="${page==="players"?`openPlayer('${r[config.id]}')`:`openTeam('${r[config.id]}')`}">${config.cols.map(c=>`<td>${c==="Player"||c==="Official Team"?`<span class="link">${fmt(r[c])}</span>`:c==="Win Rate"?pct(r[c]):fmt(r[c])}</td>`).join("")}</tr>`).join("")||`<tr><td class="empty" colspan="${config.cols.length}">No records found.</td></tr>`;
+  }
+  $("filter").value="";$("filter").oninput=draw;draw();
+}
+function openEvent(id){
+  let e=eventById(id);
+  let th=rows("Team Tournament History").filter(x=>normId(x.Event_ID)===normId(id));
+  let ph=rows("Player Tournament History").filter(x=>normId(x.Event_ID)===normId(id));
+  let pr=rows("Prize Money").filter(x=>normId(x.Event_ID)===normId(id));
+  th.sort((a,b)=>placementRank(a.Placement)-placementRank(b.Placement));
+  let teamIds=[...new Set(th.map(x=>normId(x.Org_ID)).filter(Boolean))];
+  let playersByTeam=teamIds.map(org=>({org,team:th.find(t=>normId(t.Org_ID)===org)?.Team||"",players:ph.filter(p=>normId(p.Org_ID)===org)}));
+  $("home").hidden=true;$("sheet-connect").hidden=true;$("metrics").hidden=true;
+  document.querySelectorAll(".section").forEach(x=>x.hidden=true);
+  $("listing").hidden=true;$("detail").hidden=false;
+  document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page==="tournaments"));
+  let standings=th.length?`<div class="tablewrap"><table><thead><tr><th>Placement</th><th>Team</th><th>Recorded result</th><th>Team prize</th></tr></thead><tbody>${th.map(t=>{let prize=pr.find(x=>normId(x.Org_ID)===normId(t.Org_ID));return `<tr><td class="${placementRank(t.Placement)===1?"gold":""}">${fmt(t.Placement)}</td><td><button class="link" onclick="openTeam('${t.Org_ID}')">${fmt(t.Team)}</button></td><td>${fmt(t["Recorded Result"])}</td><td>${prize?fmt(prize.Prize):"—"}</td></tr>`}).join("")}</tbody></table></div>`:`<div class="empty">No team placements recorded for this tournament yet.</div>`;
+  let roster=playersByTeam.map(g=>`<div class="mini"><h3>${fmt(g.team)} <span class="tag">${g.players.length} players listed</span></h3>${g.players.length?`<div class="tablewrap"><table><thead><tr><th>Player</th><th>Role</th><th>Games</th><th>W–L</th><th>Placement</th></tr></thead><tbody>${g.players.map(p=>`<tr><td><button class="link" onclick="openPlayer('${p.Player_ID}')">${fmt(p.Player)}</button></td><td>${fmt(p.Role)}</td><td>${fmt(p.Games)}</td><td>${fmt(p["W–L"])}</td><td>${fmt(p["Placement / Result"])}</td></tr>`).join("")}</tbody></table></div>`:`<p>No player appearances recorded for this team.</p>`}</div>`).join("");
+  $("detail").innerHTML=`<button class="back" onclick="go('tournaments')">← All tournaments</button><div class="profile-hero"><div class="eyebrow">${fmt(e.Type)} · ${fmt(e.Event_ID)}</div><h1>${fmt(e["Date / Edition"])}</h1><p>${fmt(e.Format)} · Prize pool: ${fmt(e["Prize Pool"])}</p><div class="winner">Champion: ${fmt(e.Champion)}</div><p style="margin-top:8px">Runner-up: ${fmt(e["Runner-up"])} · Third place: ${fmt(e["Third Place"])}</p></div><h2 class="subhead">Teams · Standings / placement</h2>${standings}<h2 class="subhead">Participating players by team</h2>${roster||`<div class="empty">No player tournament history recorded.</div>`}<h2 class="subhead">Key results</h2><div class="mini"><p>${fmt(e["Key Results"])}</p></div>`;
+}
+function openPlayer(id){
+  let p=playerById(id),s=playerStats(id);
+  let history=rows("Player Tournament History").filter(x=>normId(x.Player_ID)===normId(id));
+  let prizes=rows("Prize Money");
+  let wins=history.map(h=>{let prize=prizes.find(x=>normId(x.Event_ID)===normId(h.Event_ID)&&normId(x.Org_ID)===normId(h.Org_ID));return prize?{...prize,event:h.Event_ID}:null}).filter(Boolean);
+  $("home").hidden=true;$("sheet-connect").hidden=true;$("metrics").hidden=true;
+  document.querySelectorAll(".section").forEach(x=>x.hidden=true);
+  $("listing").hidden=true;$("detail").hidden=false;
+  let teamsSeen=[...new Set(history.map(h=>h.Team).filter(Boolean))],roles=[...new Set(history.map(h=>h.Role).filter(Boolean))];
+  $("detail").innerHTML=`<button class="back" onclick="go('players')">← Player directory</button><div class="profile-hero"><div class="eyebrow">Player profile · ${fmt(id)}</div><h1>${fmt(p.Player)}</h1><p>${teamsSeen.join(" · ")||"No team history recorded"}</p><div class="profile-stats"><div class="metric"><b>${fmt(s["Games Played"]??p.Games)}</b><span>GAMES PLAYED</span></div><div class="metric"><b>${fmt(s.Wins)}–${fmt(s.Losses)}</b><span>CAREER W–L</span></div><div class="metric"><b>${pct(s["Win Rate"]??p["Win Rate"])}</b><span>WIN RATE</span></div><div class="metric"><b>${fmt(s.Championships)}</b><span>CHAMPIONSHIPS</span></div></div></div>
+  <div class="twocol"><div class="mini"><h3>Team history</h3>${history.length?history.map(h=>`<p><b>${fmt(h.Team)}</b> · ${fmt(h.Tournament)}<br><span class="muted">${fmt(h.Role)} · ${fmt(h["Placement / Result"])}</span></p>`).join(""):`<p>No tournament history recorded.</p>`}</div><div class="mini"><h3>Career overview</h3><p><b>Roles:</b> ${roles.join(", ")||fmt(p.Roles)}</p><p><b>Top 3 finishes:</b> ${fmt(s["Top 3 Finishes"])}</p><p><b>Recorded tournament appearances:</b> ${history.length}</p></div></div>
+  <h2 class="subhead">Winnings / team prize history</h2>${wins.length?`<div class="tablewrap"><table><thead><tr><th>Tournament</th><th>Team</th><th>Placement</th><th>Team prize</th></tr></thead><tbody>${wins.map(w=>`<tr><td>${fmt(w.Tournament)}</td><td>${fmt(w.Team)}</td><td>${fmt(w.Placement)}</td><td class="gold">${fmt(w.Prize)}</td></tr>`).join("")}</tbody></table></div><p class="notice">These are team-level prize amounts from the source database, shown for tournaments in which this player appeared. They are not confirmed individual payouts or personal earnings.</p>`:`<div class="empty">No prize money entry is linked to this player's recorded team appearances.</div>`}
+  <h2 class="subhead">Tournament history</h2><div class="tablewrap"><table><thead><tr><th>Tournament</th><th>Team</th><th>Role</th><th>Games</th><th>W–L</th><th>Placement</th></tr></thead><tbody>${history.map(h=>`<tr class="clickrow" onclick="openEvent('${h.Event_ID}')"><td>${fmt(h.Tournament)}</td><td>${fmt(h.Team)}</td><td>${fmt(h.Role)}</td><td>${fmt(h.Games)}</td><td>${fmt(h["W–L"])}</td><td>${fmt(h["Placement / Result"])}</td></tr>`).join("")}</tbody></table></div>`;
+}
+function openTeam(id){
+  let t=teams.find(x=>normId(x.Org_ID)===normId(id))||{};
+  let history=rows("Team Tournament History").filter(x=>normId(x.Org_ID)===normId(id));
+  let roster=rows("Player Tournament History").filter(x=>normId(x.Org_ID)===normId(id));
+  let rosterHistory=rows("Roster History").filter(x=>normId(x.Org_ID)===normId(id));
+
+  const extractDate = (row) => {
+    let ev = eventById(row.Event_ID);
+    let raw = String(ev["Date / Edition"] || row.Tournament || "");
+    let m = raw.match(/(January|February|March|April|May|June|July|August|September|October|November|December)\s+(?:\d{1,2},\s*)?(\d{4})/i);
+    if (m) return `${m[1]} ${m[2]}`;
+    return raw.split("·")[0].trim();
+  };
+
+  let groupedMap = new Map();
+  let allRecords = [...roster, ...rosterHistory];
+  allRecords.forEach(r => {
+    let key = normId(r.Player_ID) || String(r.Player || "").trim().toLowerCase();
+    if (!key) return;
+    if (!groupedMap.has(key)) {
+      groupedMap.set(key, {
+        Player_ID: r.Player_ID,
+        Player: r.Player,
+        roles: new Set(),
+        dates: [],
+        games: 0,
+        seenEvents: new Set()
+      });
+    }
+    let entry = groupedMap.get(key);
+    if (r.Role) entry.roles.add(r.Role);
+    let d = extractDate(r);
+    if (d && !entry.dates.includes(d)) entry.dates.push(d);
+    let evKey = normId(r.Event_ID) || String(r.Tournament || "").trim().toUpperCase();
+    if (r.Games !== undefined && r.Games !== null && r.Games !== "" && !entry.seenEvents.has(evKey)) {
+      entry.games += (parseNum(r.Games) || 0);
+      entry.seenEvents.add(evKey);
+    }
+  });
+
+  let consolidatedPlayers = Array.from(groupedMap.values()).map(p => {
+    let rh = rosterHistory.find(x =>
+      (p.Player_ID && normId(x.Player_ID) === normId(p.Player_ID)) ||
+      String(x.Player || "").trim().toLowerCase() === String(p.Player || "").trim().toLowerCase()
+    );
+    let tenure = "—";
+    if (rh && (rh["Join Date"] || rh["Joined"] || rh["Start Date"] || rh["Leave Date"] || rh["Left"] || rh["End Date"])) {
+      let start = rh["Join Date"] || rh["Joined"] || rh["Start Date"] || "Unknown";
+      let end = rh["Leave Date"] || rh["Left"] || rh["End Date"] || "Present";
+      tenure = `${start} - ${end}`;
+    } else if (p.dates.length > 0) {
+      let sortedDates = [...p.dates].sort((a, b) => Date.parse("1 " + a) - Date.parse("1 " + b));
+      tenure = sortedDates.length > 1
+        ? `${sortedDates[0]} - ${sortedDates[sortedDates.length - 1]}`
+        : sortedDates[0];
+    }
+    return {
+      ...p,
+      roleList: [...p.roles].join(", ") || "—",
+      tenure
+    };
+  });
+
+  $("home").hidden=true;$("sheet-connect").hidden=true;$("metrics").hidden=true;
+  document.querySelectorAll(".section").forEach(x=>x.hidden=true);
+  $("listing").hidden=true;$("detail").hidden=false;
+  $("detail").innerHTML=`<button class="back" onclick="go('teams')">← Team directory</button><div class="profile-hero"><div class="eyebrow">Organization profile · ${fmt(id)}</div><h1>${fmt(t["Official Team"])}</h1><p>${fmt(t["Historical Names / Aliases"])}</p></div><div class="profile-stats"><div class="metric"><b>${fmt(t["Series Played"])}</b><span>SERIES</span></div><div class="metric"><b>${fmt(t["Matches Won"])}</b><span>WINS</span></div><div class="metric"><b>${pct(t["Win Rate"])}</b><span>WIN RATE</span></div><div class="metric"><b>${fmt(t.Championships)}</b><span>TITLES</span></div></div><h2 class="subhead">Tournament history</h2><div class="tablewrap"><table><thead><tr><th>Tournament</th><th>Placement</th><th>Result</th></tr></thead><tbody>${history.map(h=>`<tr class="clickrow" onclick="openEvent('${h.Event_ID}')"><td>${fmt(h.Tournament)}</td><td>${fmt(h.Placement)}</td><td>${fmt(h["Recorded Result"])}</td></tr>`).join("")}</tbody></table></div><h2 class="subhead">Players recorded for this organization</h2><div class="tablewrap"><table><thead><tr><th>Player</th><th>Active Period</th><th>Role</th><th>Games</th></tr></thead><tbody>${consolidatedPlayers.map(p=>`<tr><td><button class="link" onclick="openPlayer('${p.Player_ID}')">${fmt(p.Player)}</button></td><td>${fmt(p.tenure)}</td><td>${fmt(p.roleList)}</td><td>${p.games || "—"}</td></tr>`).join("")}</tbody></table></div>`;
+}
+
+function setSyncStatus(message){const el=$("sync-status");if(el)el.textContent=message;}
+function cleanEndpoint(url){return String(url||"").trim().replace(/\?$/,"");}
+function requestSheetSync(){
+  const endpoint=cleanEndpoint($("sheet-url").value);
+  if(!endpoint){setSyncStatus("Paste your deployed Apps Script web app URL first.");return;}
+  if(!/^https:\/\/script\.google\.com\/macros\/s\/[^\s]+\/exec(?:\?.*)?$/.test(endpoint)){setSyncStatus("That does not look like a Google Apps Script /exec URL.");return;}
+  localStorage.setItem("nyx_sheet_endpoint",endpoint);
+  setSyncStatus("Syncing live records from Google Sheet…");
+  const old=document.getElementById("nyx-jsonp");if(old)old.remove();
+  const callback="__nyxSheetData_"+Date.now();
+  window[callback]=function(payload){
+    try{
+      if(!payload||!payload.sheets)throw new Error("No sheet data returned.");
+      DB=payload;S=DB.sheets||{};refreshDataRefs();
+      renderHome();
+      setSyncStatus("Auto-synced · "+new Date().toLocaleString()+" · "+events.length+" tournaments, "+players.length+" players.");
+      const active=document.querySelector(".nav button.active")?.dataset.page||"home";
+      if(active!=="home")renderList(active);
+    }catch(err){
+      setSyncStatus("Sync failed: "+err.message);
+    }finally{
+      delete window[callback];
+      const el=document.getElementById("nyx-jsonp");if(el)el.remove();
+    }
+  };
+  const script=document.createElement("script");
+  script.id="nyx-jsonp";
+  script.onerror=function(){
+    setSyncStatus("Could not reach the Sheet. Check Web App access (Anyone) and /exec URL.");
+    delete window[callback];script.remove();
+  };
+  script.src=endpoint+(endpoint.includes("?")?"&":"?")+"callback="+encodeURIComponent(callback)+"&t="+Date.now();
+  document.body.appendChild(script);
+}
+
+$("connect-sheet").addEventListener("click",requestSheetSync);
+$("sync-sheet").addEventListener("click",requestSheetSync);
+
+const activeEndpoint=localStorage.getItem("nyx_sheet_endpoint")||DEFAULT_SHEET_ENDPOINT;
+if(activeEndpoint && !activeEndpoint.includes("YOUR_DEPLOYMENT_ID")){
+  $("sheet-url").value=activeEndpoint;
+  requestSheetSync();
+}else{
+  setSyncStatus("Paste your /exec URL and click Save & connect (or set DEFAULT_SHEET_ENDPOINT in index.html).");
+}
+
+document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",()=>go(b.dataset.page)));
+window.go=go;window.openEvent=openEvent;window.openPlayer=openPlayer;window.openTeam=openTeam;
+</script></body></html>
